@@ -1,0 +1,494 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f4fb">
+  <meta name="description" content="Zhanatuly Alisher — student CV, physics olympiads, mentoring, and community volunteering.">
+  <title>Zhanatuly Alisher — Student CV</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #f6f4fb;
+      --card: #fff;
+      --ink: #241d39;
+      --muted: #706a7e;
+      --line: #e7e2ef;
+      --accent: #5b478f;
+      --accent-soft: #eeeafb;
+      --orange: #c9825f;
+      --green: #5b478f;
+      --green-soft: #eeeafb;
+      --serif: "Palatino Linotype", "Book Antiqua", Georgia, serif;
+      --sans: "Avenir Next", Avenir, "Segoe UI", ui-sans-serif, system-ui, sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: var(--sans);
+      font-size: 15px;
+      line-height: 1.65;
+    }
+
+    a { color: inherit; }
+
+    .page {
+      width: min(1120px, calc(100% - 48px));
+      margin: 0 auto;
+      padding: 38px 0 56px;
+    }
+
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      margin-bottom: 32px;
+    }
+
+    .wordmark {
+      color: var(--green);
+      font-family: var(--serif);
+      font-size: 21px;
+      font-weight: 700;
+      letter-spacing: -.04em;
+      text-decoration: none;
+    }
+
+    .topbar-right {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+    }
+
+    nav { display: flex; gap: 22px; }
+
+    nav a {
+      color: var(--muted);
+      font-size: 13px;
+      text-decoration: none;
+    }
+
+    nav a:hover, nav a:focus-visible { color: var(--green); }
+
+    .print-button {
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 9px 16px;
+      background: transparent;
+      color: var(--ink);
+      font: inherit;
+      font-size: 12px;
+      cursor: pointer;
+    }
+
+    .print-button:hover { border-color: var(--green); color: var(--green); }
+
+    .hero {
+      position: relative;
+      overflow: hidden;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 230px;
+      gap: 48px;
+      align-items: center;
+      min-height: 318px;
+      padding: 48px 58px;
+      border-radius: 10px;
+      background: linear-gradient(130deg, #34264f 0%, #594585 65%, #70599c 100%);
+      color: #fffefa;
+    }
+
+    .hero::after {
+      position: absolute;
+      right: -80px;
+      bottom: -180px;
+      width: 420px;
+      height: 420px;
+      border: 1px solid rgb(255 255 255 / 13%);
+      border-radius: 50%;
+      box-shadow: 0 0 0 42px rgb(255 255 255 / 4%), 0 0 0 84px rgb(255 255 255 / 4%);
+      content: "";
+      pointer-events: none;
+    }
+
+    .eyebrow {
+      margin: 0 0 14px;
+      color: #d9ccef;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: .17em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      max-width: 650px;
+      margin: 0;
+      font-family: var(--serif);
+      font-size: clamp(42px, 6vw, 68px);
+      font-weight: 400;
+      letter-spacing: -.055em;
+      line-height: 1.04;
+    }
+
+    .hero-copy {
+      max-width: 570px;
+      margin: 20px 0 0;
+      color: #ece6f5;
+      font-size: 15px;
+    }
+
+    .hero-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px 20px;
+      margin-top: 24px;
+      color: #fffefa;
+      font-size: 12px;
+    }
+
+    .hero-links a { text-decoration-color: rgb(255 255 255 / 45%); text-underline-offset: 4px; }
+
+    .monogram {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      width: 184px;
+      height: 184px;
+      place-items: center;
+      justify-self: center;
+      border: 1px solid rgb(255 255 255 / 38%);
+      border-radius: 50%;
+      color: #f2e3d6;
+      font-family: var(--serif);
+      font-size: 55px;
+      letter-spacing: -.08em;
+    }
+
+    .metrics {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      margin: 24px 0 34px;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      background: var(--card);
+      box-shadow: 0 8px 26px rgb(52 38 79 / 4%);
+    }
+
+    .metric {
+      padding: 19px 28px;
+      text-align: center;
+    }
+
+    .metric + .metric { border-left: 1px solid var(--line); }
+
+    .metric strong {
+      display: block;
+      color: var(--green);
+      font-family: var(--serif);
+      font-size: 31px;
+      font-weight: 400;
+      letter-spacing: -.04em;
+      line-height: 1.15;
+    }
+
+    .metric span {
+      display: block;
+      margin-top: 5px;
+      color: var(--muted);
+      font-size: 11px;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+    }
+
+    .content-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.55fr) minmax(250px, .85fr);
+      gap: 24px;
+      align-items: start;
+    }
+
+    .column { display: grid; gap: 24px; }
+
+    .card {
+      padding: 28px 30px;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      background: var(--card);
+      box-shadow: 0 8px 26px rgb(52 38 79 / 4%);
+    }
+
+    .section-heading {
+      display: flex;
+      align-items: baseline;
+      gap: 12px;
+      margin: 0 0 22px;
+      font-family: var(--serif);
+      font-size: 25px;
+      font-weight: 400;
+      letter-spacing: -.035em;
+      line-height: 1.25;
+    }
+
+    .section-number {
+      color: var(--orange);
+      font-family: var(--sans);
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: .12em;
+    }
+
+    .intro {
+      margin: 0;
+      color: #46534d;
+      font-size: 14px;
+    }
+
+    .timeline { display: grid; gap: 0; }
+
+    .timeline-item {
+      position: relative;
+      padding: 0 0 21px 20px;
+      border-left: 1px solid #ddd6e9;
+    }
+
+    .timeline-item:last-child { padding-bottom: 0; border-left-color: transparent; }
+
+    .timeline-item::before {
+      position: absolute;
+      top: 5px;
+      left: -4px;
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--orange);
+      content: "";
+    }
+
+    .item-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 4px 12px;
+      align-items: baseline;
+    }
+
+    .item-top h3 {
+      margin: 0;
+      font-size: 14px;
+      font-weight: 650;
+      letter-spacing: -.01em;
+    }
+
+    .item-date { color: var(--muted); font-size: 11px; white-space: nowrap; }
+
+    .item-subtitle { margin: 2px 0 5px; color: var(--accent); font-size: 12px; }
+
+    .item-description { margin: 0; color: var(--muted); font-size: 12px; }
+
+    .tag-list { display: flex; flex-wrap: wrap; gap: 8px; }
+
+    .tag {
+      padding: 6px 10px;
+      border-radius: 999px;
+      background: var(--green-soft);
+      color: var(--green);
+      font-size: 11px;
+    }
+
+    .contact-list { display: grid; gap: 13px; margin: 0; padding: 0; list-style: none; }
+
+    .contact-list li { color: var(--muted); font-size: 12px; overflow-wrap: anywhere; }
+    .contact-list strong { display: block; margin-bottom: 2px; color: var(--ink); font-size: 10px; letter-spacing: .1em; text-transform: uppercase; }
+    .contact-list a { text-decoration-color: var(--line); text-underline-offset: 3px; }
+
+    footer {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      margin-top: 28px;
+      color: var(--muted);
+      font-size: 11px;
+    }
+
+    @media (max-width: 760px) {
+      .page { width: min(100% - 30px, 560px); padding-top: 22px; }
+      .topbar { margin-bottom: 20px; }
+      .topbar-right { gap: 12px; }
+      nav { display: none; }
+      .hero { grid-template-columns: 1fr; gap: 24px; min-height: 0; padding: 36px 28px; }
+      .monogram { grid-row: 1; width: 96px; height: 96px; justify-self: start; font-size: 34px; }
+      .hero-copy { font-size: 14px; }
+      .metrics { grid-template-columns: repeat(2, 1fr); margin: 16px 0 22px; }
+      .metric { padding: 15px 8px; }
+      .metric + .metric { border-left: 0; }
+      .metric:nth-child(even) { border-left: 1px solid var(--line); }
+      .metric:nth-child(n+3) { border-top: 1px solid var(--line); }
+      .metric strong { font-size: 25px; }
+      .metric span { font-size: 9px; }
+      .content-grid { grid-template-columns: 1fr; gap: 18px; }
+      .column { gap: 18px; }
+      .card { padding: 23px 21px; }
+    }
+
+    @media (max-width: 390px) {
+      .print-button { padding: 8px 11px; }
+      .wordmark { font-size: 19px; }
+      .metric strong { font-size: 22px; }
+    }
+
+    @media print {
+      :root { --paper: #fff; --card: #fff; }
+      body { background: #fff; font-size: 11px; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+      .page { width: 100%; padding: 0; }
+      .topbar, .print-button, footer { display: none; }
+      .hero { min-height: auto; padding: 28px 34px; }
+      .hero::after { display: none; }
+      .monogram { width: 130px; height: 130px; }
+      .metrics { margin: 14px 0 18px; }
+      .metric { padding: 11px; }
+      .content-grid { gap: 14px; }
+      .column { gap: 14px; }
+      .card { padding: 18px 20px; break-inside: avoid; }
+      a { text-decoration: none; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header class="topbar">
+      <a class="wordmark" href="#" aria-label="Back to top">CV / Portfolio</a>
+      <div class="topbar-right">
+        <nav aria-label="Main navigation">
+          <a href="#profile">Profile</a>
+          <a href="#achievements">Achievements</a>
+          <a href="#teaching">Teaching</a>
+          <a href="#service">Service</a>
+        </nav>
+        <button class="print-button" type="button" onclick="window.print()">Download / Print</button>
+      </div>
+    </header>
+
+    <section class="hero" aria-labelledby="name">
+      <div>
+        <p class="eyebrow">Student · Science &amp; Community</p>
+        <h1 id="name">Zhanatuly Alisher</h1>
+        <p class="hero-copy">Curious student with a strong academic foundation, a passion for physics, and a commitment to mentoring younger students and serving the community.</p>
+        <div class="hero-links">
+          <a href="mailto:aliserzanatuly@gmail.com">aliserzanatuly@gmail.com</a>
+          <a href="https://www.instagram.com/alish_er2511/" target="_blank" rel="noopener noreferrer">@alish_er2511</a>
+        </div>
+      </div>
+      <div class="monogram" aria-hidden="true">ZA</div>
+    </section>
+
+    <section class="metrics" aria-label="Academic scores">
+      <div class="metric"><strong>7.0</strong><span>IELTS</span></div>
+      <div class="metric"><strong>1480</strong><span>SAT</span></div>
+      <div class="metric"><strong>4.7 / 5</strong><span>GPA</span></div>
+      <div class="metric"><strong>4</strong><span>AP Calculus BC</span></div>
+    </section>
+
+    <div class="content-grid">
+      <div class="column">
+        <section class="card" id="profile">
+          <h2 class="section-heading"><span class="section-number">01</span> Profile</h2>
+          <p class="intro">I am a motivated student interested in science and problem-solving. Physics competitions have strengthened my analytical thinking, while mentoring younger students and volunteering have taught me the value of teamwork and contributing to my community.</p>
+        </section>
+
+        <section class="card" id="achievements">
+          <h2 class="section-heading"><span class="section-number">02</span> Achievements</h2>
+          <div class="timeline">
+            <article class="timeline-item">
+              <div class="item-top">
+                <h3>Silver Medal — Regional Physics Olympiad</h3>
+                <span class="item-date">Grade 9</span>
+              </div>
+              <p class="item-subtitle">Qualified for the national stage</p>
+              <p class="item-description">Earned silver at the regional competition and advanced to the national-level olympiad.</p>
+            </article>
+            <article class="timeline-item">
+              <div class="item-top">
+                <h3>Bronze Medal — Regional Physics Olympiad</h3>
+                <span class="item-date">Grade 10</span>
+              </div>
+              <p class="item-description">Earned bronze in the regional physics competition.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="card" id="teaching">
+          <h2 class="section-heading"><span class="section-number">03</span> Teaching &amp; Mentorship</h2>
+          <div class="timeline">
+            <article class="timeline-item">
+              <div class="item-top">
+                <h3>Olympiad Physics Tutor</h3>
+                <span class="item-date">Grades 7–9</span>
+              </div>
+              <p class="item-description">Taught olympiad-level physics to students in grades 7–9. One student I mentored earned a silver medal at the International Zhautykov Olympiad and absolute gold at the Republican Physics Olympiad.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="card" id="service">
+          <h2 class="section-heading"><span class="section-number">04</span> Volunteering</h2>
+          <div class="timeline">
+            <article class="timeline-item">
+              <div class="item-top">
+                <h3>Volunteer</h3>
+                <span class="item-date">Community service</span>
+              </div>
+              <p class="item-subtitle">Жылы Жүрек</p>
+              <p class="item-description">Helped organize community fairs and prepare meals for people in need, working alongside fellow volunteers to support local families.</p>
+            </article>
+          </div>
+        </section>
+      </div>
+
+      <aside class="column" aria-label="Additional information">
+        <section class="card">
+          <h2 class="section-heading"><span class="section-number">05</span> Education</h2>
+          <div class="timeline">
+            <article class="timeline-item">
+              <div class="item-top"><h3>Secondary Education</h3></div>
+              <p class="item-subtitle">Bilim-Innovation Lyceum</p>
+              <p class="item-description">Current student · Expected graduation: May 2027</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="card">
+          <h2 class="section-heading"><span class="section-number">06</span> Strengths</h2>
+          <div class="tag-list">
+            <span class="tag">Physics</span>
+            <span class="tag">Teaching</span>
+            <span class="tag">Problem-solving</span>
+            <span class="tag">Teamwork</span>
+            <span class="tag">Community service</span>
+            <span class="tag">Event support</span>
+          </div>
+        </section>
+
+        <section class="card">
+          <h2 class="section-heading"><span class="section-number">07</span> Contact</h2>
+          <ul class="contact-list">
+            <li><strong>Email</strong><a href="mailto:aliserzanatuly@gmail.com">aliserzanatuly@gmail.com</a></li>
+            <li><strong>Instagram</strong><a href="https://www.instagram.com/alish_er2511/" target="_blank" rel="noopener noreferrer">@alish_er2511</a></li>
+            <li><strong>Location</strong>Kokshetau, Kazakhstan</li>
+          </ul>
+        </section>
+      </aside>
+    </div>
+
+    <footer>
+      <span>Zhanatuly Alisher · Student CV</span>
+      <span>Thanks for taking the time to learn about me.</span>
+    </footer>
+  </main>
+</body>
+</html>
